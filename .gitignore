@@ -1,0 +1,41 @@
+# ── Data (proprietary / confidential) ─────────────────────────────────────
+data/
+
+# ── Generated outputs ──────────────────────────────────────────────────────
+reports/
+
+# ── Notebooks ──────────────────────────────────────────────────────────────
+notebooks/
+
+# ── Presentation materials ─────────────────────────────────────────────────
+presentation/
+Settlement Windows/
+
+# ── Project / methodology documentation ────────────────────────────────────
+CLAUDE.md
+TODO.md
+src/evaluation.md
+src/presentation_notes.md
+src/auto_compress_checkpoint.md
+docs/
+
+# ── Case-specific utility scripts ──────────────────────────────────────────
+inspect_pptx.py
+inspect_detail.py
+update_pptx.py
+check_mean.py
+generate_pdf_report.py
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ── Tooling ────────────────────────────────────────────────────────────────
+.claude/
+.vscode/
+.idea/
+*.DS_Store
